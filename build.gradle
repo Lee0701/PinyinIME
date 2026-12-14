@@ -4,11 +4,11 @@ buildscript {
         google()
     }
     dependencies {
-        classpath 'com.android.tools.build:gradle:9.4.1'
+        classpath libs.gradle
     }
 }
 
-apply plugin: 'com.android.application'
+apply plugin: 'com.android.library'
 
 android {
     namespace 'com.android.inputmethod.pinyin'
@@ -21,14 +21,8 @@ android {
     useLibrary 'android.test.base'
 
     defaultConfig {
-        minSdkVersion 21
+        minSdkVersion 24
         targetSdkVersion 37
-        versionName "1.0"
-
-        applicationId 'com.android.inputmethod.pinyin'
-        vectorDrawables.useSupportLibrary = false
-
-        signingConfig signingConfigs.debug
     }
 
     buildTypes {
